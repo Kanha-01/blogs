@@ -1,0 +1,11 @@
+<%- include("partials/header") -%>
+<h1>HOME</h1>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus eaque vitae eos laudantium enim quod veniam, pariatur soluta nobis officia nesciunt explicabo excepturi magni ipsa culpa a quae, voluptates, sapiente perspiciatis ut! Mollitia deserunt eveniet voluptates incidunt facilis officiis temporibus modi illum neque libero? Praesentium quasi numquam tempore veniam nihil fugiat molestiae dolorum, dolorem, inventore ducimus dicta incidunt. Sequi, nisi reiciendis ut incidunt laboriosam ab reprehenderit perferendis excepturi cupiditate eveniet eos architecto corporis iure tenetur possimus voluptas molestias est rem vitae qui aliquam unde officiis enim? Esse praesentium autem quam aspernatur similique explicabo voluptas incidunt tempore sed dolore necessitatibus, dolores error rerum saepe hic perferendis ex veniam eaque illum, molestiae nemo beatae labore, voluptate aperiam. Optio laborum dicta omnis maiores minus commodi quam nostrum tempore facere eius iste, illum eos rerum fuga doloremque expedita atque, natus ullam dolorum temporibus delectus. Inventore voluptatem illo ducimus eius sapiente consequatur corrupti voluptas temporibus!</p>
+
+<% for (let i=0; i<blogs.length; i++){ %>
+    <h3> <%= blogs[i].title%></h3>
+    <p> <%= blogs[i].post.substring(0,100) + " ..."%>
+    <a href="post/<%= blogs[i].title%>">Read more</a>
+    </p>
+<% } %>
+<%- include("partials/footer") -%>
